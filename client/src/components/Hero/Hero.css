@@ -1,0 +1,24 @@
+.hero {
+  min-height: 100vh;
+  background: #0b0b0f;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  color: white;
+  font-size: 55px;
+}
+
+.hero p {
+  color: #bdbdbd;
+  font-size: 20px;
+  max-width: 700px;
+  margin: 20px auto;
+}
+.hero-text{
+    color:#b8b8b8;
+    max-width:700px;
+    margin:20px auto 40px;
+    line-height:1.7;
+}

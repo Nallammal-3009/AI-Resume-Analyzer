@@ -1,0 +1,32 @@
+.analyze-btn{
+
+padding:18px 45px;
+
+background:linear-gradient(90deg,#7c3aed,#a855f7);
+
+color:white;
+
+font-size:18px;
+
+border:none;
+
+border-radius:12px;
+
+cursor:pointer;
+
+margin-top:15px;
+
+transition:.3s;
+
+}
+
+.analyze-btn:hover{
+
+transform:scale(1.05);
+
+}
+.analyze-btn:disabled {
+  background: #555;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
