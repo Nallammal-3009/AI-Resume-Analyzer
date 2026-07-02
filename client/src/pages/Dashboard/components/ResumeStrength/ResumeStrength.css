@@ -1,0 +1,23 @@
+.resume-strength{
+    background:#1e293b;
+    border:1px solid #334155;
+    border-radius:16px;
+    padding:24px;
+    margin-top:30px;
+}
+
+.resume-strength h2{
+    color:white;
+    margin-bottom:20px;
+}
+
+.resume-strength ul{
+    list-style:none;
+    padding:0;
+}
+
+.resume-strength li{
+    color:#e2e8f0;
+    margin-bottom:14px;
+    font-size:16px;
+}

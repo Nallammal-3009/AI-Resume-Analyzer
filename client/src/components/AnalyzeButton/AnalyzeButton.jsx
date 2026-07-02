@@ -1,26 +1,18 @@
 import "./AnalyzeButton.css";
 import { useState } from "react";
-
-function AnalyzeButton({ isFileUploaded }) {
-
+function AnalyzeButton({ isFileUploaded, onAnalyze }) {
   const [loading, setLoading] = useState(false);
 
   const handleAnalyze = () => {
 
     setLoading(true);
 
-    setTimeout(() => {
-
-      alert("Resume Analysis Completed!");
-
-      setLoading(false);
-
-    },2000);
-
+        setTimeout(() => {
+        onAnalyze();
+        setLoading(false);
+        }, 2000);
   };
-
   return (
-
     <button
       className="analyze-btn"
       disabled={!isFileUploaded || loading}

@@ -1,0 +1,23 @@
+.ai-suggestions{
+    background:#1e293b;
+    border:1px solid #334155;
+    border-radius:16px;
+    padding:24px;
+    margin-top:30px;
+}
+
+.ai-suggestions h2{
+    color:white;
+    margin-bottom:20px;
+}
+
+.ai-suggestions ul{
+    list-style:none;
+    padding:0;
+}
+
+.ai-suggestions li{
+    color:#e2e8f0;
+    margin-bottom:14px;
+    line-height:1.6;
+}

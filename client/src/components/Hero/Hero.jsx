@@ -5,8 +5,7 @@ import UploadBox from "../UploadBox/UploadBox";
 import JobRoleInput from "../JobRoleInput/JobRoleInput";
 import AnalyzeButton from "../AnalyzeButton/AnalyzeButton";
 
-function Hero() {
-
+function Hero({ onAnalyze }) {
   const [isFileUploaded, setIsFileUploaded] = useState(false);
 
   return (
@@ -23,8 +22,7 @@ function Hero() {
 
       <JobRoleInput />
 
-      <AnalyzeButton isFileUploaded={isFileUploaded} />
-
+      <AnalyzeButton  isFileUploaded={isFileUploaded}onAnalyze={onAnalyze}/>
     </section>
   );
 }

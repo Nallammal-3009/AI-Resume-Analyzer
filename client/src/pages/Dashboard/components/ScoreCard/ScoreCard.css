@@ -1,0 +1,51 @@
+.score-card{
+    background:#1E293B;
+    padding:30px;
+    border-radius:20px;
+    width:320px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.score-card h2{
+    color:white;
+    margin-bottom:25px;
+}
+
+.score-circle {
+    width: 180px;
+    height: 180px;
+    margin: 20px auto;
+    border-radius: 50%;
+
+    background: conic-gradient(
+        #3B82F6 89%,
+        #334155 89%
+    );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+}
+.score-card p{
+    margin-top:25px;
+    color:#94A3B8;
+}
+.score-inner{
+    width:140px;
+    height:140px;
+
+    background:#1E293B;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:38px;
+    font-weight:bold;
+    color:white;
+}
